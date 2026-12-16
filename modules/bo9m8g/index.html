@@ -41,7 +41,8 @@
   .modulex-acilis-katman-patlama-etiket .modulex-acilis-katman-patlama-rikon { color: --accentInk--; font-size: 22px; }
   .modulex-acilis-katman-patlama-etiket .modulex-acilis-katman-patlama-rdeger { font-weight: 800; }
   .modulex-acilis-katman-patlama-etiket .modulex-acilis-katman-patlama-rmetin { color: --muted--; font-size: 0.9rem; }
-  .modulex-acilis-katman-patlama-yigin { display: grid; min-width: 0; padding-block: clamp(30px, 5vw, 60px); }
+  /* yığın dikey bir istif (tek sütun, plakalar negatif margin ile üst üste biner) — ızgara değil: flex sütunu; grid'de çakışan plakalar «3+1 satır» gibi okunuyordu (g-20261207-6018 adım 6) */
+  .modulex-acilis-katman-patlama-yigin { display: flex; flex-direction: column; min-width: 0; padding-block: clamp(30px, 5vw, 60px); }
   .modulex-acilis-katman-patlama-kat { position: relative; z-index: calc(var(--n) - var(--i)); display: grid; grid-template-columns: clamp(150px, 17vw, 220px) minmax(0, 1fr); align-items: center; gap: 12px; margin-block-start: calc(clamp(150px, 17vw, 220px) * -0.62); transition: margin 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
   .modulex-acilis-katman-patlama-kat:first-child { margin-block-start: 0; }
   .modulex-acilis-katman-patlama-yigin:hover .modulex-acilis-katman-patlama-kat:not(:first-child) { margin-block-start: calc(clamp(150px, 17vw, 220px) * -0.4); }

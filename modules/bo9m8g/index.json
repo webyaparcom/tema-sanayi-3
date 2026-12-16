@@ -1,7 +1,7 @@
 {
   "name": "Açılış Katman Patlaması — izometrik üst üste plakalar, kılavuzlu katman etiketleri",
   "description": "Bir yanda üst etiket, h1, metin, düğmeler ve rozet; diğer yanda izometrik (rotateX + rotateZ) üst üste duran plakalardan oluşan patlatılmış görünüm: her madde bir katman, en üst plakaya görsel doku olarak basılır; her plakanın yanında kesik kılavuz çizgisiyle bağlanan etiket (ikon · değer · metin). Plakalar girişte yukarıdan düşer; üzerine gelince katmanlar aralanır. acilis-kart-yigini düz kartları kaydırarak üst üste koyar, acilis-izgara-cizgi dik ızgaradır; bu modül maddeleri 3B izometrik katman plakalarına çevirir (ambalaj/ürün katmanları gibi), plakalar ile etiketler kılavuz çizgisiyle bağlanır ve fareyle aralanır. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": "stacks",
   "category": "hero",
   "subCategory": "exploded-layers",
