@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,10 +1897,10 @@
           "ru": "Читаем редуктор слой за слоем"
         },
         "metin": {
-          "tr": "Bu sayıda dişli kutusunu dört katmana ayırdık: döküm gövde, taşlanmış dişli takımı, mil ve rulmanlar, yağ ve sızdırmazlık. Katmanların üzerine gelin; her biri aralanır. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "In this issue we take the gearbox apart in four layers: cast housing, ground gear set, shafts and bearings, oil and seals. Hover over the layers to spread them apart. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "في هذا العدد فككنا علبة التروس إلى أربع طبقات: الهيكل المصبوب، ومجموعة التروس المجلّخة، والأعمدة والمحامل، والزيت والحشوات. مرّر فوق الطبقات لتتباعد. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "In dieser Ausgabe haben wir das Getriebe in vier Schichten zerlegt: Gussgehäuse, geschliffener Zahnradsatz, Welle und Lager, Öl und Dichtung. Fahren Sie über die Schichten; jede öffnet sich. Zahlen, Prüfberichte und Dokumente sind fiktiv (DEMO).",
+          "tr": "Bu sayıda dişli kutusunu dört katmana ayırdık: döküm gövde, taşlanmış dişli takımı, mil ve rulmanlar, yağ ve sızdırmazlık. Katmanların üzerine gelin; her biri aralanır. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "In this issue we take the gearbox apart in four layers: cast housing, ground gear set, shafts and bearings, oil and seals. Hover over the layers to spread them apart. Figures, test reports and certificates are fictional.",
+          "ar": "في هذا العدد فككنا علبة التروس إلى أربع طبقات: الهيكل المصبوب، ومجموعة التروس المجلّخة، والأعمدة والمحامل، والزيت والحشوات. مرّر فوق الطبقات لتتباعد. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "In dieser Ausgabe haben wir das Getriebe in vier Schichten zerlegt: Gussgehäuse, geschliffener Zahnradsatz, Welle und Lager, Öl und Dichtung. Fahren Sie über die Schichten; jede öffnet sich. Zahlen, Prüfberichte und Dokumente sind fiktiv.",
           "ru": "В этом выпуске мы разделили редуктор на четыре слоя: литой корпус, шлифованный комплект шестерён, вал и подшипники, масло и уплотнения. Наведите на слои — каждый раскрывается. Цифры, протоколы испытаний и документы условные (ДЕМО)."
         },
         "img": "/img/sanayi-makine-1.webp",
@@ -2099,11 +2099,11 @@
           "ru": "Показания четырехчасового нагрузочного теста"
         },
         "metin": {
-          "tr": "Tüpler ölçülen değeri izin verilen sınıra göre gösterir; sınırın altında kalmak hedeftir. Örnek seri: HE-90. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Each tube shows the measured value against the permitted limit; staying below the limit is the goal. Sample series: HE-90. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "يُظهر كل أنبوب القيمة المقيسة مقارنةً بالحد المسموح؛ والهدف البقاء دون الحد. السلسلة النموذجية: HE-90. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Die Röhren zeigen den gemessenen Wert im Verhältnis zum zulässigen Grenzwert; das Ziel ist, unter dem Grenzwert zu bleiben. Beispielserie: HE-90. Zahlen, Prüfberichte und Dokumente sind fiktiv (DEMO).",
-          "ru": "Трубки показывают измеренное значение относительно допустимого предела; цель — оставаться ниже предела. Пример серии: HE-90. Цифры, протоколы испытаний и документы вымышлены (DEMO)."
+          "tr": "Tüpler ölçülen değeri izin verilen sınıra göre gösterir; sınırın altında kalmak hedeftir. Örnek seri: HE-90. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Each tube shows the measured value against the permitted limit; staying below the limit is the goal. Sample series: HE-90. Figures, test reports and certificates are fictional.",
+          "ar": "يُظهر كل أنبوب القيمة المقيسة مقارنةً بالحد المسموح؛ والهدف البقاء دون الحد. السلسلة النموذجية: HE-90. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Die Röhren zeigen den gemessenen Wert im Verhältnis zum zulässigen Grenzwert; das Ziel ist, unter dem Grenzwert zu bleiben. Beispielserie: HE-90. Zahlen, Prüfberichte und Dokumente sind fiktiv.",
+          "ru": "Трубки показывают измеренное значение относительно допустимого предела; цель — оставаться ниже предела. Пример серии: HE-90. Цифры, протоколы испытаний и документы вымышлены."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
         "text": "var(--mx-site-text, #111318)",
@@ -2125,11 +2125,11 @@
           "ru": "Показания четырехчасового нагрузочного теста"
         },
         "description": {
-          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
-          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены (DEMO)."
+          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Figures, test reports and certificates are fictional.",
+          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv.",
+          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены."
         }
       },
       "data": [
@@ -2294,10 +2294,10 @@
           "ru": "Мера того, что мы говорим"
         },
         "metin": {
-          "tr": "Soldaki her ilkenin karşısında onu ölçen kanıt durur. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Each principle on the left faces the proof that measures it. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "يقابل كلَّ مبدأ على اليسار الدليلُ الذي يقيسه. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Jedem Prinzip links steht der Beweis gegenüber, der es misst. Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
+          "tr": "Soldaki her ilkenin karşısında onu ölçen kanıt durur. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Each principle on the left faces the proof that measures it. Figures, test reports and certificates are fictional.",
+          "ar": "يقابل كلَّ مبدأ على اليسار الدليلُ الذي يقيسه. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Jedem Prinzip links steht der Beweis gegenüber, der es misst. Zahlen, Testberichte und Zertifikate sind fiktiv.",
           "ru": "Каждому принципу слева соответствует доказательство, которое его измеряет. Цифры, отчеты о тестировании и сертификаты вымышлены (ДЕМО)."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -2341,11 +2341,11 @@
           "ru": "Мера того, что мы говорим"
         },
         "description": {
-          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
-          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены (DEMO)."
+          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Figures, test reports and certificates are fictional.",
+          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv.",
+          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены."
         }
       },
       "data": [
@@ -2499,10 +2499,10 @@
           "ru": "Вопросы при выборе редуктора"
         },
         "metin": {
-          "tr": "«Tümü» düğmesiyle bütün yanıtları birlikte açabilirsiniz. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Use «All» to open every answer at once. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "استخدم «الكل» لفتح جميع الإجابات معًا. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Mit der Schaltfläche «Alle» öffnen Sie sämtliche Antworten gleichzeitig. Zahlen, Prüfberichte und Dokumente sind fiktiv (DEMO).",
+          "tr": "«Tümü» düğmesiyle bütün yanıtları birlikte açabilirsiniz. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Use «All» to open every answer at once. Figures, test reports and certificates are fictional.",
+          "ar": "استخدم «الكل» لفتح جميع الإجابات معًا. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Mit der Schaltfläche «Alle» öffnen Sie sämtliche Antworten gleichzeitig. Zahlen, Prüfberichte und Dokumente sind fiktiv.",
           "ru": "Кнопкой «Все» можно открыть сразу все ответы. Цифры, протоколы испытаний и документы вымышленные (ДЕМО)."
         },
         "tekAcik": false,
@@ -2542,11 +2542,11 @@
           "ru": "Вопросы при выборе редуктора"
         },
         "description": {
-          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
-          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены (DEMO)."
+          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Figures, test reports and certificates are fictional.",
+          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv.",
+          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены."
         }
       },
       "data": [
@@ -2769,11 +2769,11 @@
           "ru": "На фабрике или на выставочном стенде"
         },
         "description": {
-          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
-          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены (DEMO)."
+          "tr": "Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "Figures, test reports and certificates are fictional.",
+          "ar": "الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Zahlen, Testberichte und Zertifikate sind fiktiv.",
+          "ru": "Цифры, тестовые отчеты и сертификаты вымышлены."
         },
         "panelTitle": {
           "tr": "Eksen Redüktör",
@@ -2783,7 +2783,7 @@
           "ru": "Eksen Redüktör"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2912,11 +2912,11 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Bursa Nilüfer OSB’de helisel, konik-helisel, planet ve servo redüktör üreten kurgusal demo firma. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "A fictional demo maker of helical, bevel-helical, planetary and servo gearboxes in Nilufer, Bursa. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "شركة تجريبية افتراضية تصنع علب تروس حلزونية ومخروطية حلزونية وكوكبية ومؤازرة في نيلوفر، بورصة. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Fiktives Demo-Unternehmen für die Herstellung von Stirnrad-, Kegelstirn-, Planeten- und Servogetrieben in Nilüfer, Bursa. Zahlen, Testberichte und Zertifikate sind fiktiv (DEMO).",
-          "ru": "Фиктивная демо-компания по производству червячных, конических, планетарных и серво-редукторов в Нилюфере, Бурса. Цифры, тестовые отчёты и сертификаты являются вымышленными (DEMO)."
+          "tr": "Bursa Nilüfer OSB’de helisel, konik-helisel, planet ve servo redüktör üreten. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "A fictional demo maker of helical, bevel-helical, planetary and servo gearboxes in Nilufer, Bursa. Figures, test reports and certificates are fictional.",
+          "ar": "شركة تجريبية افتراضية تصنع علب تروس حلزونية ومخروطية حلزونية وكوكبية ومؤازرة في نيلوفر، بورصة. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Fiktives Demo-Unternehmen für die Herstellung von Stirnrad-, Kegelstirn-, Planeten- und Servogetrieben in Nilüfer, Bursa. Zahlen, Testberichte und Zertifikate sind fiktiv.",
+          "ru": "Фиктивная демо-компания по производству червячных, конических, планетарных и серво-редукторов в Нилюфере, Бурса. Цифры, тестовые отчёты и сертификаты являются вымышленными."
         },
         "tel": "+90 224 084 26 26",
         "eposta": "defter@eksen.example",
@@ -2954,7 +2954,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Bursa Nilüfer OSB’de redüktör üreten kurgusal demo firma.",
+          "tr": "Bursa Nilüfer OSB’de redüktör üreten.",
           "en": "A fictional demo gearbox maker in Nilufer, Bursa.",
           "ar": "شركة تجريبية افتراضية لعلب التروس في نيلوفر، بورصة.",
           "de": "Fiktives Demo-Unternehmen für Getriebe in Nilüfer, Bursa.",
@@ -3011,7 +3011,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3150,10 +3150,10 @@
           "ru": "Пять серий, сорок лет, одна ось"
         },
         "metin": {
-          "tr": "Çubuklar her serinin üretimde kaldığı yılları gösterir; bugüne uzananlar hâlâ üretimde. Seri adları model adıdır. Rakamlar, test raporları ve belgeler kurgusaldır (DEMO).",
-          "en": "The bars show the years each series stayed in production; those reaching today are still made. Series names are model names. Figures, test reports and certificates are fictional (DEMO).",
-          "ar": "تُظهر الأشرطة سنوات بقاء كل سلسلة في الإنتاج؛ والممتدة حتى اليوم ما زالت تُصنع. أسماء السلاسل أسماء طرازات. الأرقام وتقارير الاختبار والشهادات افتراضية (DEMO).",
-          "de": "Die Balken zeigen, wie viele Jahre jede Serie in Produktion war; die bis heute reichenden sind noch in Produktion. Die Seriennamen sind Modellnamen. Zahlen, Prüfberichte und Dokumente sind fiktiv (DEMO).",
+          "tr": "Çubuklar her serinin üretimde kaldığı yılları gösterir; bugüne uzananlar hâlâ üretimde. Seri adları model adıdır. Rakamlar, test raporları ve belgeler kurgusaldır.",
+          "en": "The bars show the years each series stayed in production; those reaching today are still made. Series names are model names. Figures, test reports and certificates are fictional.",
+          "ar": "تُظهر الأشرطة سنوات بقاء كل سلسلة في الإنتاج؛ والممتدة حتى اليوم ما زالت تُصنع. أسماء السلاسل أسماء طرازات. الأرقام وتقارير الاختبار والشهادات افتراضية.",
+          "de": "Die Balken zeigen, wie viele Jahre jede Serie in Produktion war; die bis heute reichenden sind noch in Produktion. Die Seriennamen sind Modellnamen. Zahlen, Prüfberichte und Dokumente sind fiktiv.",
           "ru": "Столбики показывают, сколько лет каждая серия оставалась в производстве; дотянувшие до сегодняшнего дня всё ещё выпускаются. Названия серий — названия моделей. Цифры, протоколы испытаний и документы вымышленные (ДЕМО)."
         },
         "bg": "var(--mx-site-bg, #ffffff)",
@@ -3454,10 +3454,10 @@
           "ru": "Информация об обработке данных"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Keşif günü, mühendisin onay aramasından sonra kesinleşir. (Demo)",
-          "en": "Your request is ready. The visit day is confirmed after the engineer calls you. (Demo)",
+          "tr": "Talebiniz hazırlandı. Keşif günü, mühendisin onay aramasından sonra kesinleşir.",
+          "en": "Your request is ready. The visit day is confirmed after the engineer calls you.",
           "ar": "طلبك جاهز. يُؤكَّد يوم الزيارة بعد اتصال المهندس. (تجريبي)",
-          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Anruf des Ingenieurs bestätigt. (Demo)",
+          "de": "Ihre Anfrage ist bereit. Der Termin wird nach dem Anruf des Ingenieurs bestätigt.",
           "ru": "Ваша заявка готова. Дата визита подтвердится после звонка инженера. (Демо)"
         },
         "konu": {

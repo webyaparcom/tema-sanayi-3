@@ -8,10 +8,10 @@
     "ru": "Осмотр"
   },
   "description": {
-    "tr": "Kat planından iş seçerek saha keşfi talebi (demo).",
-    "en": "Site-visit request by picking jobs on a floor plan (demo).",
+    "tr": "Kat planından iş seçerek saha keşfi talebi.",
+    "en": "Site-visit request by picking jobs on a floor plan.",
     "ar": "طلب زيارة ميدانية باختيار الأعمال من المخطط (تجريبي).",
-    "de": "Besichtigungsanfrage vor Ort, indem Sie im Grundriss Arbeiten auswählen (Demo).",
+    "de": "Besichtigungsanfrage vor Ort, indem Sie im Grundriss Arbeiten auswählen.",
     "ru": "Заявка на выезд на объект с выбором работ по поэтажному плану (демо)."
   },
   "keyword": {
